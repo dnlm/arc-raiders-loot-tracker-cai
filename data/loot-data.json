@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T20:04:08.188Z",
+  "lastUpdated": "2026-12-03T23:45:24.496Z",
   "items": [
     {
       "name": "Acoustic Guitar",
@@ -3713,9 +3713,9 @@
       "rarity": "Epic",
       "recyclesToText": "Cannot be recycled",
       "recyclesToItems": [],
-      "sellPrice": null,
+      "sellPrice": 1000,
       "recycledSellPrice": 0,
-      "stackSize": "1",
+      "stackSize": "3",
       "category": "Quick Use",
       "expedition": false,
       "quest": false
