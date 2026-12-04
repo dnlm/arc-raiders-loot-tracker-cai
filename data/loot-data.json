@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T23:45:24.496Z",
+  "lastUpdated": "2026-12-04T12:56:40.269Z",
   "items": [
     {
       "name": "Acoustic Guitar",
@@ -609,7 +609,7 @@
       "rarity": "Epic",
       "recyclesToText": "Cannot be recycled",
       "recyclesToItems": [],
-      "sellPrice": null,
+      "sellPrice": 100,
       "recycledSellPrice": 0,
       "stackSize": "1",
       "category": "Topside Material",
@@ -757,10 +757,15 @@
       "link": "/wiki/Banjo",
       "image": "https://arcraiders.wiki/w/images/thumb/2/2b/Banjo.png/75px-Banjo.png.webp",
       "rarity": "Rare",
-      "recyclesToText": "Cannot be recycled",
-      "recyclesToItems": [],
-      "sellPrice": null,
-      "recycledSellPrice": 0,
+      "recyclesToText": "1× Steel Cable",
+      "recyclesToItems": [
+        {
+          "quantity": 1,
+          "name": "Steel Cable"
+        }
+      ],
+      "sellPrice": 1000,
+      "recycledSellPrice": 270,
       "stackSize": "1",
       "category": "Quick Use",
       "expedition": false,
@@ -1105,6 +1110,20 @@
     {
       "name": "Aphelion Blueprint",
       "link": "/wiki/Aphelion_Blueprint",
+      "image": "https://arcraiders.wiki/w/images/thumb/9/98/Blueprint.png/75px-Blueprint.png.webp",
+      "rarity": "",
+      "recyclesToText": "Cannot be recycled",
+      "recyclesToItems": [],
+      "sellPrice": 5000,
+      "recycledSellPrice": 0,
+      "stackSize": "1",
+      "category": "Blueprint",
+      "expedition": false,
+      "quest": false
+    },
+    {
+      "name": "Banjo Blueprint",
+      "link": "/wiki/Banjo_Blueprint",
       "image": "https://arcraiders.wiki/w/images/thumb/9/98/Blueprint.png/75px-Blueprint.png.webp",
       "rarity": "",
       "recyclesToText": "Cannot be recycled",
@@ -4944,10 +4963,15 @@
       "link": "/wiki/Harmonica",
       "image": "https://arcraiders.wiki/w/images/thumb/b/b8/Harmonica.png/75px-Harmonica.png.webp",
       "rarity": "Uncommon",
-      "recyclesToText": "Cannot be recycled",
-      "recyclesToItems": [],
-      "sellPrice": null,
-      "recycledSellPrice": 0,
+      "recyclesToText": "4× Metal Parts",
+      "recyclesToItems": [
+        {
+          "quantity": 4,
+          "name": "Metal Parts"
+        }
+      ],
+      "sellPrice": 1000,
+      "recycledSellPrice": 300,
       "stackSize": "1",
       "category": "Quick Use",
       "expedition": false,
