@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T13:40:31.189Z",
+  "lastUpdated": "2026-12-12T13:40:41.782Z",
   "items": [
     {
       "name": "Acoustic Guitar",
@@ -3862,20 +3862,6 @@
       "recycledSellPrice": 0,
       "stackSize": "5",
       "category": "Research Item",
-      "expedition": false,
-      "quest": false
-    },
-    {
-      "name": "Expired Override Code",
-      "link": "/wiki/Expired_Override_Code",
-      "image": "",
-      "rarity": "Common",
-      "recyclesToText": "Cannot be recycled",
-      "recyclesToItems": [],
-      "sellPrice": 100,
-      "recycledSellPrice": 0,
-      "stackSize": "1",
-      "category": "Key",
       "expedition": false,
       "quest": false
     },
@@ -8784,9 +8770,23 @@
       "quest": false
     },
     {
+      "name": "Expired Override Code",
+      "link": "/wiki/Expired_Override_Code",
+      "image": "https://arcraiders.wiki/w/images/thumb/6/67/Storm_Hut_Override_Code.png/75px-Storm_Hut_Override_Code.png.webp",
+      "rarity": "Common",
+      "recyclesToText": "Cannot be recycled",
+      "recyclesToItems": [],
+      "sellPrice": 100,
+      "recycledSellPrice": 0,
+      "stackSize": "1",
+      "category": "Key",
+      "expedition": false,
+      "quest": false
+    },
+    {
       "name": "Storm Hut Override Code",
       "link": "/wiki/Storm_Hut_Override_Code",
-      "image": "",
+      "image": "https://arcraiders.wiki/w/images/thumb/6/67/Storm_Hut_Override_Code.png/75px-Storm_Hut_Override_Code.png.webp",
       "rarity": "Rare",
       "recyclesToText": "Cannot be recycled",
       "recyclesToItems": [],
