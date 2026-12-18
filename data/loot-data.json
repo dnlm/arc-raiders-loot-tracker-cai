@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T04:39:38.955Z",
+  "lastUpdated": "2026-12-18T03:55:58.991Z",
   "items": [
     {
       "name": "Acoustic Guitar",
@@ -6441,7 +6441,7 @@
       "recyclesToItems": [],
       "sellPrice": 100,
       "recycledSellPrice": 0,
-      "stackSize": "",
+      "stackSize": "1",
       "category": "Key",
       "expedition": false,
       "quest": false
@@ -6455,7 +6455,7 @@
       "recyclesToItems": [],
       "sellPrice": 100,
       "recycledSellPrice": 0,
-      "stackSize": "",
+      "stackSize": "1",
       "category": "Key",
       "expedition": false,
       "quest": false
@@ -6469,7 +6469,7 @@
       "recyclesToItems": [],
       "sellPrice": 100,
       "recycledSellPrice": 0,
-      "stackSize": "",
+      "stackSize": "1",
       "category": "Key",
       "expedition": false,
       "quest": false
@@ -8677,6 +8677,20 @@
       "quest": false
     },
     {
+      "name": "Stella Montis Archives Key",
+      "link": "/wiki/Stella_Montis_Archives_Key",
+      "image": "https://arcraiders.wiki/w/images/thumb/1/19/Stella_Montis_Key.png/75px-Stella_Montis_Key.png.webp",
+      "rarity": "Epic",
+      "recyclesToText": "Cannot be recycled",
+      "recyclesToItems": [],
+      "sellPrice": 100,
+      "recycledSellPrice": 0,
+      "stackSize": "1",
+      "category": "Key",
+      "expedition": false,
+      "quest": false
+    },
+    {
       "name": "Stella Montis Assembly Admin Key",
       "link": "/wiki/Stella_Montis_Assembly_Admin_Key",
       "image": "https://arcraiders.wiki/w/images/thumb/1/19/Stella_Montis_Key.png/75px-Stella_Montis_Key.png.webp",
@@ -8709,20 +8723,6 @@
       "link": "/wiki/Stella_Montis_Security_Checkpoint_Key",
       "image": "https://arcraiders.wiki/w/images/thumb/1/19/Stella_Montis_Key.png/75px-Stella_Montis_Key.png.webp",
       "rarity": "Rare",
-      "recyclesToText": "Cannot be recycled",
-      "recyclesToItems": [],
-      "sellPrice": 100,
-      "recycledSellPrice": 0,
-      "stackSize": "1",
-      "category": "Key",
-      "expedition": false,
-      "quest": false
-    },
-    {
-      "name": "Stella Montis Archives Key",
-      "link": "/wiki/Stella_Montis_Archives_Key",
-      "image": "https://arcraiders.wiki/w/images/thumb/1/19/Stella_Montis_Key.png/75px-Stella_Montis_Key.png.webp",
-      "rarity": "Epic",
       "recyclesToText": "Cannot be recycled",
       "recyclesToItems": [],
       "sellPrice": 100,
