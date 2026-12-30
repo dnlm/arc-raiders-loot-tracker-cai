@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T05:55:12.063Z",
+  "lastUpdated": "2026-12-30T04:56:14.730Z",
   "items": [
     {
       "name": "Acoustic Guitar",
@@ -9149,7 +9149,7 @@
       "link": "/wiki/Tether_Launcher",
       "image": "https://arcraiders.wiki/w/images/thumb/3/31/Tether_Launcher.png/75px-Tether_Launcher.png.webp",
       "rarity": "Rare",
-      "recyclesToText": "1× Mechanical Components, 1× Rope",
+      "recyclesToText": "1× Mechanical Components, 1× Steel Cable",
       "recyclesToItems": [
         {
           "quantity": 1,
@@ -9157,11 +9157,11 @@
         },
         {
           "quantity": 1,
-          "name": "Rope"
+          "name": "Steel Cable"
         }
       ],
-      "sellPrice": null,
-      "recycledSellPrice": 1140,
+      "sellPrice": 3000,
+      "recycledSellPrice": 910,
       "stackSize": "1",
       "category": "Quick Use",
       "expedition": false,
