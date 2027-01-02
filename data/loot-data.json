@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T05:22:25.303Z",
+  "lastUpdated": "2027-01-02T04:51:18.298Z",
   "items": [
     {
       "name": "Acoustic Guitar",
@@ -8713,7 +8713,7 @@
       "recyclesToItems": [],
       "sellPrice": 100,
       "recycledSellPrice": 0,
-      "stackSize": "",
+      "stackSize": "1",
       "category": "Key",
       "expedition": false,
       "quest": false
